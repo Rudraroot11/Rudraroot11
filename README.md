@@ -1,22 +1,30 @@
 
 <div align="center">
 
-<img src="https://github.com/Rudraroot11.png" width="160" alt="RudraRoot Logo"/>
-# Milan Khandelwal
+<img src="./rudraroot-banner.png" alt="RudraRoot Cybersecurity Banner" width="100%">
 
-### Aspiring Penetration Tester | Cybersecurity & VAPT
+<h1>Milan Khandelwal</h1>
 
-**Understand Systems. Identify Risks. Secure.**
+<h3>Aspiring Penetration Tester | Cybersecurity &amp; VAPT</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-98F5D5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/milan-khandelwal-10214225a)
+<p><b>Understand Systems. Identify Risks. Secure.</b></p>
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-98F5D5?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0D1117)](https://tryhackme.com/p/Karn11)
+<p>
+<a href="https://www.linkedin.com/in/milan-khandelwal-10214225a"><img src="https://img.shields.io/badge/LinkedIn-98F5D5?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="LinkedIn"></a>
+<a href="https://tryhackme.com/p/Karn11"><img src="https://img.shields.io/badge/TryHackMe-98F5D5?style=for-the-badge&logo=tryhackme&logoColor=0D1117" alt="TryHackMe"></a>
+<a href="https://profile.hackthebox.com/profile/01a293db-e7be-772b-98e2-fb144d5f2e35"><img src="https://img.shields.io/badge/Hack_The_Box-98F5D5?style=for-the-badge&logo=hackthebox&logoColor=0D1117" alt="Hack The Box"></a>
+</p>
 
-[![HackTheBox](https://img.shields.io/badge/Hack%20The%20Box-Profile-98F5D5?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0D1117)](https://profile.hackthebox.com/profile/01a293db-e7be-772b-98e2-fb144d5f2e35)
+<p>
+Open to Cybersecurity Internships &amp; Junior VAPT Opportunities
+</p>
 
 </div>
 
 ---
+
+
+
 
 ## 01 // About Me
 
