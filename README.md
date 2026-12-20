@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:183C38,100:98F5D5&height=220&section=header&text=RUDRAROOT&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Milan%20Khandelwal%20%7C%20Cybersecurity%20%26%20VAPT&descAlignY=60&descSize=17" width="100%"/>
-
+<img src="https://github.com/Rudraroot11.png" width="160" alt="RudraRoot Logo"/>
 # Milan Khandelwal
 
 ### Aspiring Penetration Tester | Cybersecurity & VAPT
